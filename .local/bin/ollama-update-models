@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Check if ollama is installed
+if ! command -v ollama >/dev/null 2>&1; then
+  echo "Error: 'ollama' is not installed or not in PATH." >&2
+  exit 1
+fi
+
+# Check if ollama server is reachable
+if ! ollama list >/dev/null 2>&1; then
+  echo "Error: Ollama server is not running or unreachable." >&2
+  exit 1
+fi
+
+echo "Checking local Ollama models..."
+
+# Get list of models, excluding the header
+mapfile -t models < <(ollama list | tail -n +2 | awk '{print $1}')
+
+if [ "${#models[@]}" -eq 0 ]; then
+  echo "No local Ollama models found."
+  exit 0
+fi
+
+updated_count=0
+skipped_count=0
+failed_count=0
+
+for model in "${models[@]}"; do
+  # Skip cloud models as they are managed remotely
+  if [[ "$model" == *":cloud" ]]; then
+    echo "Skipping cloud model: ${model}"
+    ((skipped_count+=1))
+    continue
+  fi
+
+  echo "Updating ${model}..."
+  if ollama pull "${model}"; then
+    ((updated_count+=1))
+  else
+    echo "Failed to update ${model}. It might be a remote-only model or the server is busy." >&2
+    ((failed_count+=1))
+  fi
+  echo
+done
+
+echo "Update complete!"
+echo "  Updated: ${updated_count}"
+echo "  Skipped: ${skipped_count}"
+echo "  Failed:  ${failed_count}"
+echo "  Total:   ${#models[@]}"
