@@ -1,0 +1,218 @@
+# Zap AI Provider Configuration for Local and Cloud Ollama
+
+# --- Local Ollama Provider ---
+[[agents.warp_agent.providers]]
+id = "ollama-local"
+name = "Local Ollama"
+kind = "OpenAiCompatible"
+api_type = "Ollama"
+base_url = "http://localhost:11434/v1/"
+
+[[agents.warp_agent.providers.models]]
+name = "Qwen 3.5 Uncensored 397B (Local)"
+id = "leckminartor/qwen3.5-uncensored:397b"
+
+
+# --- Ollama Cloud Provider ---
+[[agents.warp_agent.providers]]
+id = "ollama-cloud"
+name = "Ollama Cloud"
+kind = "OpenAiCompatible"
+api_type = "Ollama"
+base_url = "http://localhost:11434/v1/"
+
+[[agents.warp_agent.providers.models]]
+name = "DeepSeek V3.1 671B"
+id = "deepseek-v3.1:671b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "DeepSeek V3.2"
+id = "deepseek-v3.2:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "DeepSeek V4 Pro"
+id = "deepseek-v4-pro:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "DeepSeek V4 Flash"
+id = "deepseek-v4-flash:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Qwen 3.5 397B"
+id = "qwen3.5:397b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Qwen 3.5"
+id = "qwen3.5:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Qwen 3.5 Uncensored 397B"
+id = "leckminartor/qwen3.5-uncensored:397b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Qwen 3 Coder 480B"
+id = "qwen3-coder:480b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Qwen 3 Coder Next"
+id = "qwen3-coder-next:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Qwen 3 Next 80B"
+id = "qwen3-next:80b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Qwen 3 VL 235B"
+id = "qwen3-vl:235b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Qwen 3 VL 235B Instruct"
+id = "qwen3-vl:235b-instruct-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Gemma 3 4B"
+id = "gemma3:4b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Gemma 3 12B"
+id = "gemma3:12b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Gemma 3 27B"
+id = "gemma3:27b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Gemma 4 31B"
+id = "gemma4:31b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Gemini 3 Flash Preview"
+id = "gemini-3-flash-preview:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Kimi K2 1T"
+id = "kimi-k2:1t-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Kimi K2.5"
+id = "kimi-k2.5:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Kimi K2.6"
+id = "kimi-k2.6:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Kimi K2 Thinking"
+id = "kimi-k2-thinking:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Ministral 3 3B"
+id = "ministral-3:3b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Ministral 3 8B"
+id = "ministral-3:8b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Ministral 3 14B"
+id = "ministral-3:14b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Mistral Large 3 675B"
+id = "mistral-large-3:675b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Minimax M2"
+id = "minimax-m2:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Minimax M2.1"
+id = "minimax-m2.1:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Minimax M2.5"
+id = "minimax-m2.5:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Minimax M2.7"
+id = "minimax-m2.7:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Minimax M3"
+id = "minimax-m3:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "GLM 4.6"
+id = "glm-4.6:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "GLM 4.7"
+id = "glm-4.7:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "GLM 5"
+id = "glm-5:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "GLM 5.1"
+id = "glm-5.1:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "GPT-OSS 20B"
+id = "gpt-oss:20b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "GPT-OSS 120B"
+id = "gpt-oss:120b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Nemotron 3 Nano 30B"
+id = "nemotron-3-nano:30b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Nemotron 3 Super"
+id = "nemotron-3-super:cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Devstral Small 2 24B"
+id = "devstral-small-2:24b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Devstral 2 123B"
+id = "devstral-2:123b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "RNJ-1 8B"
+id = "rnj-1:8b-cloud"
+
+[[agents.warp_agent.providers.models]]
+name = "Cogito 2.1 671B"
+id = "cogito-2.1:671b-cloud"
+
+
+[agents.byop.last_used_model_id]
+
+[agents.third_party]
+
+[agents.third_party.per_agent]
+Antigravity = { tabmenu = true, titlebar = true, toolbar = true }
+Claude = { tabmenu = true, titlebar = true, toolbar = true }
+Copilot = { tabmenu = true, titlebar = true, toolbar = true }
+Gemini = { tabmenu = true, titlebar = true, toolbar = true }
+
+[appearance]
+
+[appearance.text]
+markdown_heading_h1_scale = 2.0
+markdown_heading_h2_scale = 1.5
+markdown_heading_h3_scale = 1.1699999570846558
+markdown_heading_h4_scale = 1.0
+markdown_heading_h5_scale = 0.8299999833106995
+markdown_heading_h6_scale = 0.75
+notebook_font_size = 14.0
+ui_font_size = 12.0
+font_size = 13.0
+
+[notifications]
+toast_duration_secs = 8
+# Empty - will use the model picker to select

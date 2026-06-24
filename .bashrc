@@ -128,31 +128,25 @@ export NVM_DIR="$HOME/dev/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 export PATH="$HOME/bin:$PATH"
-export PATH="$PATH:$HOME/bin"
 
-# export OLLAMA_API_KEY moved to secrets
 export OLLAMA_MODEL="minimax-m2.5:cloud"
 eval "$(uv generate-shell-completion bash)"
 
 # bun
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
-export PATH=$HOME/.npm-global/bin:$PATH
-. "$HOME/.cargo/env"
-# export GEMINI_API_KEY moved to secrets
+
 # ============================================
 
 # Workspace directories
 export WORKSPACE_ROOT="/home/faisal-fahad"
 export PROJECTS_DIR="$WORKSPACE_ROOT/projects"
-export DEVICE_REPO="$WORKSPACE_ROOT/device-repo"
-
-# Add workspace bin to PATH
-export PATH="$WORKSPACE_ROOT/bin:$PATH"
-export PATH="$WORKSPACE_ROOT/.local/bin:$PATH"
 
 # Node/NPM global configuration
 export NPM_CONFIG_PREFIX="$HOME/.npm-global"
+
+# Add workspace and local bin to PATH
+export PATH="$WORKSPACE_ROOT/bin:$PATH"
 export PATH="$HOME/.npm-global/bin:$PATH"
 
 # Python/UV configuration
@@ -166,8 +160,6 @@ export COMPOSE_DOCKER_CLI_BUILD=1
 # Common aliases for workspace
 alias projects='cd "$PROJECTS_DIR"'
 alias dev='cd "$PROJECTS_DIR/ToolHunt.ai"'
-alias ai-lab='cd "$DEVICE_REPO/ai-lab"'
-alias projects='cd "$PROJECTS_DIR"'
 
 # Git aliases
 alias gs='git status'
@@ -209,11 +201,7 @@ export PATH="/home/faisal-fahad/.ashlr/bin:$PATH"
 
 
 
-# Fastfetch for Warp
-if [[ $- == *i* ]]; then
-fi
-
-# Run fastfetch once on first prompt
+# Fastfetch for Warp - run once on first prompt
 
 # --- Warp Customization Start ---
 _warp_fastfetch() {
@@ -255,4 +243,3 @@ fi
 if [[ ":$PATH:" != *":$HOME/.local/bin:"* ]]; then
     export PATH="$HOME/.local/bin:$PATH"
 fi
-
