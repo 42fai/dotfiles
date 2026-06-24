@@ -4,9 +4,9 @@
 [[agents.warp_agent.providers]]
 id = "ollama-local"
 name = "Local Ollama"
-kind = "OpenAiCompatible"
-api_type = "Ollama"
-base_url = "http://localhost:11434/v1/"
+kind = "open_ai_compatible"
+api_type = "open_ai"
+base_url = "http://localhost:11434/v1"
 
 [[agents.warp_agent.providers.models]]
 name = "Qwen 3.5 Uncensored 397B (Local)"
@@ -17,9 +17,9 @@ id = "leckminartor/qwen3.5-uncensored:397b"
 [[agents.warp_agent.providers]]
 id = "ollama-cloud"
 name = "Ollama Cloud"
-kind = "OpenAiCompatible"
-api_type = "Ollama"
-base_url = "http://localhost:11434/v1/"
+kind = "open_ai_compatible"
+api_type = "open_ai"
+base_url = "http://localhost:11434/v1"
 
 [[agents.warp_agent.providers.models]]
 name = "DeepSeek V3.1 671B"
@@ -197,8 +197,10 @@ id = "cogito-2.1:671b-cloud"
 [agents.third_party.per_agent]
 Antigravity = { tabmenu = true, titlebar = true, toolbar = true }
 Claude = { tabmenu = true, titlebar = true, toolbar = true }
+Codex = { tabmenu = true, titlebar = true, toolbar = true }
 Copilot = { tabmenu = true, titlebar = true, toolbar = true }
 Gemini = { tabmenu = true, titlebar = true, toolbar = true }
+OpenCode = { tabmenu = true, titlebar = false, toolbar = true }
 
 [appearance]
 
